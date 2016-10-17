@@ -14,7 +14,7 @@ _If set to yes, only founders can test the extension with PayPal Sandbox_
 * Make a donation
 * Check that your are redirected on PayPal Test Store  
 **CAUTION: If you don't see** `Test Store` **check your ACP settings**
-
+![Test Store](http://skouat.github.io/ext_paypal_donation/images/ppde_paypal_config_01.png)
 * Use the following credentials
     * For `$` (USD) currency:  
       email: buyer-usd@ppde-testing.tld  
