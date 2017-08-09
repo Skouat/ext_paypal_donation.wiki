@@ -3,7 +3,7 @@
 > **Information below are only for tests and can only be used in a** [PayPal Sandbox](https://developer.paypal.com/developer/accounts/) **environment.**
 
 ## Admin settings
-Go to `ACP > Extension > PayPal Donation > General Settings` and set one of the following Merchant acccount
+Go to `ACP > Extension > PayPal Donation > PayPal IPN features` and set one of the following PayPal Sandbox Accounts
 * For `$` (USD) currency: merchant-usd@ppde-testing.tld
 * For `€` (EUR) currency: merchant-eur@ppde-testing.tld
 
